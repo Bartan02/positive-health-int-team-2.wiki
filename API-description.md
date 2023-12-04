@@ -39,4 +39,8 @@ GET /test
 
 
 # Activities microservice
-
+> POST /activity/start/ 
+>
+> POST /activity/stop/
+>
+> POST /activity/update-location/
