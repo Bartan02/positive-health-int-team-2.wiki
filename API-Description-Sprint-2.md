@@ -40,11 +40,25 @@ GET /test
 
 # Activities microservice
 POST /activities/start/ 
-> REQ 
+> REQ: { userId, startLocation } 
+>
+> RES: { activityId, message: 'Activity successfully started' }
+
 POST /activities/stop/
+> REQ: { activityId, maximumSpeed }
 >
+> RES: {
+            distance: 201,
+            totalTime: 234,
+            maximumSpeed: 24,
+            message: 'Activity stopped successfully',
+        }
+
 POST /activities/update-location/
+> REQ: { activityId, currentLocation, maximumSpeed }
 >
+> RES: BODY { distance: 203, message: 'Location updated successfully', maximumSpeed: 24 }
+
 GET /activities/records
 > REQ: ---
 >
@@ -63,3 +77,4 @@ GET /activities/records
             },
             "maximum_speed": 21
         }
+
