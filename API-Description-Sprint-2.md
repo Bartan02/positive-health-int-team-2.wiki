@@ -42,6 +42,19 @@ GET /test
 >
 > RES: BODY: It works
 
+# API gateway microservice
+
+POST /create-meeting - about creating a new meeting
+> REQ: { activity, meetingStartTime, meetingEndTime, latitude, longitude, skillLevel}
+>
+> { message: 'New meeting created', meetingId: result.insertId }
+
+GET /get-all-meetings - get all meetings in the database
+> REQ: ---
+>
+> RES: BODY: { meetings: rows }
+
+
 
 # Activities microservice
 POST /activities/start/ 
