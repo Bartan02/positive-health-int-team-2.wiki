@@ -12,25 +12,30 @@ GET /test - simple test path
 
 # Authentication microservice
 
-POST /register
+POST /auth/register
 > REQ: BODY: { email, username, password}
 >
 > RES: BODY: { token, redirect: "/logintest"}
 
-POST /login
+POST /auth/login
 > REQ: BODY: { email, username, password}
 >
 > RES: BODY: { token, redirect: "/logintest", user;id: user.id}
 
-POST /logout
+POST /auth/logout
 > REQ: HEADER: Authorization
 >
 > RES: BODY: { message: "Logout successful", redirect: "/"}
 
-GET /logintest
+GET /auth//logintest
 > REQ: HEADER: Authorization
 >
 > RES: BODY: {message: 'Profile accessed successfully',  redirect: '/logintest'}
+
+GET '/auth/getuserid'
+> REQ: HEADER: Authorization
+>
+> RES: BODY: {userId}
 
 GET /test
 > REQ : ---
