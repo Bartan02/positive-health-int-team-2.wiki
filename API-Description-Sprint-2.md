@@ -42,7 +42,7 @@ GET /test
 >
 > RES: BODY: It works
 
-# API gateway microservice
+# Map service
 
 POST /create-meeting - about creating a new meeting
 > REQ: { activity, meetingStartTime, meetingEndTime, latitude, longitude, skillLevel}
