@@ -39,8 +39,27 @@ GET /test
 
 
 # Activities microservice
-> POST /activity/start/ 
+POST /activities/start/ 
+> REQ 
+POST /activities/stop/
 >
-> POST /activity/stop/
+POST /activities/update-location/
 >
-> POST /activity/update-location/
+GET /activities/records
+> REQ: ---
+>
+> RES: BODY: {
+            "activity_id": "0ei0o54y4",
+            "user_id": "1234",
+            "start_time": "2023-12-07T11:38:49.000Z",
+            "start_location": {
+                "latitude": 51.494520362514855,
+                "longitude": 3.615577183667212
+            },
+            "distance": 17.939830223382586,
+            "last_location": {
+                "latitude": 51.494571554873374,
+                "longitude": 3.61554948608949
+            },
+            "maximum_speed": 21
+        }
