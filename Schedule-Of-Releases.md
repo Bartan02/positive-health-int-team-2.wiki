@@ -18,8 +18,8 @@ Our project adheres to a structured release schedule to ensure a steady flow of 
 | 2.0.0   | 2023-12-18   | Implemented map, friends microservices.  |
 | 3.0.0   | 2024-01-19   | Bug fixes, Implemented chat, friends, user profile microservices, finished product design |
 | 3.0.1   | 2024-01-19   | Hotfix for calories calculation |
-| 3.0.2   | 2024-01-19   | Hotfix in design |
-| 3.0.3   | 2024-01-19   | Hotfix for the map |
+| 3.0.2   | 2024-01-19   | Hotfix not loading map |
+| 3.0.3   | 2024-01-19   | Hotfix bug on activity results that there is more than 2 numbers after coma |
 
 ## Release Process
 
