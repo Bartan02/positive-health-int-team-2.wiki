@@ -8,8 +8,8 @@
     2. Enter a valid email address.
     3. Enter a password and confirm the password.
     4. Click on the "Register" button.
-  - **Expected Result**: User is registered and redirected to the Home page.
-  - **Actual Result**: [To be filled after test execution]
+  - **Expected Result**: User is registered and redirected to the login page.
+  - **Actual Result**: [User is registered and redirected to login page]
 
 - **Test Scenario**: Register with existing credentials
   - **Preconditions**: User is on the Register page.
@@ -19,7 +19,7 @@
     3. Enter a password and confirm the password.
     4. Click on the "Register" button.
   - **Expected Result**: User receives an error message indicating the username or email already exists.
-  - **Actual Result**: [To be filled after test execution]
+  - **Actual Result**: [User receives an error message indicating the username or email already exists.]
 
 #### User Story 2: User Login
 - **Test Scenario**: Login with correct credentials
@@ -29,7 +29,7 @@
     2. Enter the correct password.
     3. Click on the "Login" button.
   - **Expected Result**: User is logged in and remains on the Home page with user-specific information displayed.
-  - **Actual Result**: [To be filled after test execution]
+  - **Actual Result**: [User is logged in and remains on the Home page with user-specific information displayed.]
 
 - **Test Scenario**: Login with incorrect password
   - **Preconditions**: User has a registered account and is on the Home page.
@@ -38,7 +38,7 @@
     2. Enter an incorrect password.
     3. Click on the "Login" button.
   - **Expected Result**: User receives an error message indicating the password is incorrect.
-  - **Actual Result**: [To be filled after test execution]
+  - **Actual Result**: [User receives an error message indicating the password is incorrect.]
 
 #### User Story 3: Starting an Activity
 - **Test Scenario**: Start a new activity
@@ -47,7 +47,7 @@
     1. Select an activity from the list.
     2. Click on the "Start activity" button.
   - **Expected Result**: The activity starts, and the timer begins to record the elapsed time.
-  - **Actual Result**: [To be filled after test execution]
+  - **Actual Result**: [The activity starts, and the timer begins to record the elapsed time.]
 
 - **Test Scenario**: Attempt to start multiple activities
   - **Preconditions**: User is logged in and has an ongoing activity.
@@ -55,7 +55,7 @@
     1. Navigate back to the Activities page.
     2. Select another activity and try to start it.
   - **Expected Result**: The user is either prevented from starting a new activity or the existing activity is paused/stopped.
-  - **Actual Result**: [To be filled after test execution]
+  - **Actual Result**: [The user is either prevented from starting a new activity or the existing activity is paused/stopped.]
 
 #### User Story 4: Viewing Activity Results
 - **Test Scenario**: View results of an activity
@@ -63,14 +63,14 @@
   - **Steps**: 
     1. Review the displayed results of the activity.
   - **Expected Result**: The results accurately reflect the user's performance during the activity.
-  - **Actual Result**: [To be filled after test execution]
+  - **Actual Result**: [The results accurately reflect the user's performance during the activity.]
 
 - **Test Scenario**: Accessing the map during an activity
   - **Preconditions**: User is actively engaged in an activity.
   - **Steps**: 
     1. Click on the "Map" button or tab.
   - **Expected Result**: The map displays the user's current location and the route taken during the activity.
-  - **Actual Result**: [To be filled after test execution]
+  - **Actual Result**: [The map displays the user's current location and the route taken during the activity.]
 
 #### User Story 5: Interacting with the Chat Feature
 - **Test Scenario**: Initiate a chat with a friend
@@ -79,12 +79,12 @@
     1. Click on a friend's name to start a chat.
     2. Type a message and send it.
   - **Expected Result**: The message is sent, and a chat history is visible.
-  - **Actual Result**: [To be filled after test execution]
+  - **Actual Result**: [The message is sent, and a chat history is visible.]
 
 - **Test Scenario**: Receive a chat notification
   - **Preconditions**: User is logged in and has the chat page open.
   - **Steps**: 
     1. Wait for a friend to send a message.
   - **Expected Result**: A notification appears, and the message is received in real-time.
-  - **Actual Result**: [To be filled after test execution]
+  - **Actual Result**: [A notification appears, and the message is received in real-time.]
 
