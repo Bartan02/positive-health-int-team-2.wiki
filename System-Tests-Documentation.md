@@ -1,5 +1,3 @@
-Sure, based on the screens provided, here's a sample system test documentation for your application that could be derived from the Figma design:
-
 ### System Tests Documentation
 
 #### User Story 1: User Registration
