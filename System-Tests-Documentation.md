@@ -65,12 +65,12 @@
   - **Expected Result**: The results accurately reflect the user's performance during the activity.
   - **Actual Result**: [The results accurately reflect the user's performance during the activity.]
 
-- **Test Scenario**: Accessing the map during an activity
-  - **Preconditions**: User is actively engaged in an activity.
+- **Test Scenario**: Accessing the map
+  - **Preconditions**: User is actively engaged in an activity and want to join other members.
   - **Steps**: 
     1. Click on the "Map" button or tab.
-  - **Expected Result**: The map displays the user's current location and the route taken during the activity.
-  - **Actual Result**: [The map displays the user's current location and the route taken during the activity.]
+  - **Expected Result**: The map displays the possible events to join, and the user press join, and gets in the list of the members.
+  - **Actual Result**: [The map displays the possible events to join, and the user press join, and gets in the list of the members.]
 
 #### User Story 5: Interacting with the Chat Feature
 - **Test Scenario**: Initiate a chat with a friend
@@ -81,10 +81,10 @@
   - **Expected Result**: The message is sent, and a chat history is visible.
   - **Actual Result**: [The message is sent, and a chat history is visible.]
 
-- **Test Scenario**: Receive a chat notification
+- **Test Scenario**: Receive a chat message
   - **Preconditions**: User is logged in and has the chat page open.
   - **Steps**: 
     1. Wait for a friend to send a message.
-  - **Expected Result**: A notification appears, and the message is received in real-time.
-  - **Actual Result**: [A notification appears, and the message is received in real-time.]
+  - **Expected Result**: A message appears, and the message is received in real-time.
+  - **Actual Result**: [A message appears, and the message is received in real-time.]
 
